@@ -16,10 +16,10 @@
 @font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
 @font-face{font-family:Figtree;font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
 @font-face{font-family:Figtree;font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
-:root{--ziel:#13A34A;--ziel-c:#0B5D2C;--ziel-cc:#0E2B1B;--fiolet:#7C1EBF;--fiolet-c:#5E1394;--ink:#16201A;--tekst:#3A463E;--szary:#F2F5F3;--linia:#DDE5E0;--max:1240px}
+:root{--ziel:#13A34A;--ziel-c:#0B5D2C;--ziel-cc:#0E2B1B;--fiolet:#7C1EBF;--fiolet-c:#5E1394;--ink:#16201A;--tekst:#3A463E;--szary:#F3ECFA;--tlo:#FAF6FD;--linia:#E4D8F0;--max:1240px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tekst);background:#fff;overflow-x:hidden}
+body{margin:0;font:400 17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tekst);background:var(--tlo);overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:var(--fiolet)}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--ink);font-weight:600;line-height:1.15;margin:0}
@@ -37,7 +37,7 @@ p{margin:0}
 .talerz{display:inline-block;width:44px;height:25px;background:currentColor;-webkit-mask:url(img/talerz-maska.png) center/contain no-repeat;mask:url(img/talerz-maska.png) center/contain no-repeat;flex:none}
 
 /* nagłówek */
-.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top{position:sticky;top:0;z-index:50;background:var(--tlo);border-bottom:1px solid var(--linia)}
 .top .wrap{display:flex;align-items:center;gap:22px;height:72px}
 .marka{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ziel-c);margin-right:auto}
 .marka b{display:block;font:600 20px/1.05 Fraunces,serif;color:var(--ink)}
@@ -48,7 +48,7 @@ p{margin:0}
 .konto{display:flex;gap:10px;align-items:center}
 .konto a.k{font-size:15px;font-weight:600;color:var(--ziel-c);text-decoration:none;padding:8px 4px}
 .konto .btn{min-height:44px;padding:0 18px;font-size:15px}
-.burger{display:none;width:46px;height:46px;border:1px solid var(--linia);border-radius:10px;background:#fff;align-items:center;justify-content:center;cursor:pointer}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--linia);border-radius:10px;background:var(--tlo);align-items:center;justify-content:center;cursor:pointer}
 .burger span,.burger span:before,.burger span:after{content:"";display:block;width:20px;height:2px;background:var(--ink);position:relative}
 .burger span:before{position:absolute;top:-6px}.burger span:after{position:absolute;top:6px}
 
@@ -80,7 +80,7 @@ section{padding:96px 0}
 .pomoc{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
 .pomoc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
 .pomoc li{padding:14px 0 14px 30px;border-bottom:1px solid var(--linia);position:relative;color:var(--ink);font-weight:500}
-.pomoc li:before{content:"";position:absolute;left:0;top:20px;width:14px;height:14px;border-radius:50%;border:2px solid var(--ziel);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 7px var(--ziel)}
+.pomoc li:before{content:"";position:absolute;left:0;top:20px;width:14px;height:14px;border-radius:50%;border:2px solid var(--ziel);box-shadow:inset 0 0 0 3px var(--tlo),inset 0 0 0 7px var(--ziel)}
 .pomoc p+p{margin-top:16px}
 
 /* karty produktów */
@@ -186,7 +186,7 @@ footer a:hover{text-decoration:underline}
   .top .wrap{height:64px;gap:10px}
   .marka b{font-size:18px}.marka small{font-size:12px}
   .marka .talerz{width:38px;height:22px}
-  .menu{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--linia);box-shadow:0 16px 30px -20px rgba(0,0,0,.3)}
+  .menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--tlo);flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--linia);box-shadow:0 16px 30px -20px rgba(0,0,0,.3)}
   .menu.otwarte{display:flex}
   .menu a{padding:14px 0;border-bottom:1px solid var(--linia);font-size:17px}
   .konto a.k{display:none}
@@ -327,7 +327,6 @@ footer a:hover{text-decoration:underline}
       <p class="opis">Plik trafia na Twój e-mail zaraz po płatności i zostaje do pobrania w Twoim koncie.</p>
     </div>
     <div class="tor trzy" id="t3">
-      <article class="karta"><div class="fot"><img src="img/ebook-odrobaczanie.webp" width="800" height="800" alt="E-book Jak się odrobaczyć?" loading="lazy"></div><div class="in"><span class="typ">E-book</span><h3>Jak się odrobaczyć?</h3><p>Co zrobić, żeby nie zaszkodzić sobie odrobaczaniem: przykładowa kuracja i możliwe dolegliwości.</p><div class="dol"><span class="cena">29 zł</span><a class="btn btn-z" href="#dostep">Kup teraz</a></div></div></article>
       <article class="karta"><div class="fot"><img src="img/ebook-kids.webp" width="800" height="800" alt="E-book Kids menu" loading="lazy"></div><div class="in"><span class="typ">E-book</span><h3>Kids menu</h3><p>Przepisy dla dzieci, większość bez glutenu i nabiału, oraz dobre nawyki żywieniowe na co dzień.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="#dostep">Kup teraz</a></div></div></article>
       <article class="karta"><div class="fot"><img src="img/ebook-praktyka.webp" width="512" height="800" alt="E-book Praktyka odżywiania" loading="lazy" style="object-position:50% 40%"></div><div class="in"><span class="typ">E-book</span><h3>Praktyka odżywiania</h3><p>Proste nawyki żywieniowe, które pomogą Ci normalnie funkcjonować w dzisiejszych czasach.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="#dostep">Kup teraz</a></div></div></article>
     </div>
@@ -352,7 +351,7 @@ footer a:hover{text-decoration:underline}
       <div class="pk-gora">Moje szkolenia <span>Konto: Anna</span></div>
       <div class="pk"><img src="img/odchudzanie-560.webp" width="560" height="420" alt="" loading="lazy"><div><b>Holistyczne odchudzanie</b><div class="pasek"><i style="width:62%"></i></div><small>Moduł 5 z 8, ostatnio oglądane wczoraj</small></div></div>
       <div class="pk"><img src="img/gastro-560.webp" width="560" height="420" alt="" loading="lazy"><div><b>Szkolenie z badania Gastro Organix</b><div class="pasek"><i style="width:25%"></i></div><small>Moduł 2 z 6</small></div></div>
-      <div class="pk"><img src="img/ebook-odrobaczanie.webp" width="800" height="800" alt="" loading="lazy" style="aspect-ratio:4/3"><div><b>E-book: Jak się odrobaczyć?</b><small>PDF do pobrania</small></div></div>
+      <div class="pk"><img src="img/ebook-kids.webp" width="800" height="800" alt="" loading="lazy"><div><b>E-book: Kids menu</b><small>PDF do pobrania</small></div></div>
     </div>
   </div>
 </section>
