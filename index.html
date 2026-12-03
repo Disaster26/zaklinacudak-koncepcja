@@ -220,22 +220,83 @@ footer a:hover{text-decoration:underline}
   .hero-foto{min-height:0}
   .hero .lead{font-size:15px}
 }
+
+.menu a[aria-current=page]{color:var(--ziel-c);font-weight:700;box-shadow:inset 0 -2px 0 var(--ziel)}
+.naglowek{background:var(--ziel-c);color:#E3F2E8;position:relative;overflow:hidden;padding:56px 0 60px}
+.naglowek .okregi{right:-260px;width:620px;height:620px}
+.naglowek .wrap{position:relative}
+.naglowek h1{color:#fff;font-size:clamp(34px,4.6vw,56px);max-width:820px;letter-spacing:-.015em}
+.naglowek p{margin-top:16px;font-size:clamp(17px,1.4vw,20px);max-width:680px;line-height:1.55}
+.okruszki{font-size:14px;margin-bottom:18px;color:#BFE0CA}
+.okruszki a{color:#fff;text-decoration:none}.okruszki a:hover{text-decoration:underline}
+.wiersze{display:grid;gap:28px}
+.wiersz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;background:#fff;border:1px solid var(--linia);border-radius:16px;padding:22px;scroll-margin-top:96px}
+.wiersz .fot{border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--szary)}
+.wiersz .fot img{width:100%;height:100%;object-fit:cover}
+.wiersz .fot.pion{aspect-ratio:4/5;max-height:520px}
+.wiersz .fot.pion img{object-position:50% 15%}
+.wiersz .typ{font-size:14px;font-weight:600;color:var(--ziel-c)}
+.wiersz h2{font-size:clamp(26px,2.6vw,34px);margin-top:6px}
+.wiersz p{margin-top:12px}
+.wiersz ul.info{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.wiersz ul.info li{padding-left:26px;position:relative}
+.wiersz ul.info li:before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;border:2px solid var(--ziel)}
+.wiersz .akcje{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+.wiersz .cena{font:600 24px/1 Fraunces,serif;color:var(--ink);margin-right:8px}
+.pas{background:var(--ziel-cc);color:#D7E6DC;padding:56px 0}
+.pas .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.pas h2{color:#fff;font-size:clamp(26px,3vw,36px)}
+.pas p{margin-top:8px}
+.dwie{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.lista{list-style:none;padding:0;margin:14px 0 0}
+.lista li{padding:10px 0 10px 26px;border-bottom:1px solid var(--linia);position:relative}
+.lista li:before{content:"";position:absolute;left:0;top:17px;width:12px;height:12px;border-radius:50%;border:2px solid var(--ziel)}
+.ramka{background:#fff;border:1px solid var(--linia);border-radius:16px;padding:28px}
+.ramka h2{font-size:clamp(24px,2.4vw,30px)}
+.ramka p+p{margin-top:12px}
+.ramka h2+p{margin-top:12px}
+.uwaga-f{border-left:4px solid var(--fiolet);background:#fff;padding:18px 20px;border-radius:0 12px 12px 0;margin-top:24px}
+.form{display:grid;gap:14px;margin-top:18px}
+.form label{display:grid;gap:6px;font-weight:600;color:var(--ink);font-size:15px}
+.form input,.form textarea{font:400 16px Figtree,sans-serif;padding:13px 14px;border:1px solid #CDBFDD;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.form input:focus,.form textarea:focus{outline:2px solid var(--fiolet);outline-offset:1px;border-color:var(--fiolet)}
+.form .zgoda{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px}
+.form .zgoda input{width:auto;margin-top:3px}
+.form .btn{justify-self:start}
+.form .male{font-size:14px;color:var(--tekst)}
+.kontakt-dane{display:grid;gap:18px;margin-top:18px}
+.kontakt-dane b{display:block;color:var(--ink);font-size:15px}
+.kontakt-dane a{font-size:19px;font-weight:600;color:var(--ziel-c);text-decoration:none}
+.login{max-width:460px}
+.login .linki{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:15px}
+.zakladki{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.zakladki span{padding:8px 14px;border-radius:999px;border:1px solid var(--linia);font-size:14px;font-weight:600;color:var(--ink);background:#fff}
+.zakladki span.ak{background:var(--fiolet);border-color:var(--fiolet);color:#fff}
+@media (max-width:899px){
+  .naglowek{padding:40px 0 44px}
+  .naglowek .okregi{display:block;right:-300px;top:30%;opacity:.7}
+  .wiersz{grid-template-columns:1fr;gap:18px;padding:14px}
+  .dwie{grid-template-columns:1fr;gap:32px}
+  .ramka{padding:20px}
+  .pas{padding:44px 0}
+}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="marka" href="#" aria-label="Żaklina Cudak, Praktyka Odżywiania - strona główna"><span class="talerz" aria-hidden="true"></span><span><b>Żaklina Cudak</b><small>Praktyka Odżywiania</small></span></a>
+    <a class="marka" href="index.html" aria-label="Żaklina Cudak, Praktyka Odżywiania - strona główna"><span class="talerz" aria-hidden="true"></span><span><b>Żaklina Cudak</b><small>Praktyka Odżywiania</small></span></a>
     <nav class="menu" id="menu" aria-label="Menu główne">
-      <a href="#szkolenia">Szkolenia</a>
-      <a href="#webinary">Webinary</a>
-      <a href="#ebooki">E-booki</a>
-      <a href="#konsultacje">Konsultacje</a>
-      <a href="#o-mnie">O mnie</a>
+      <a href="szkolenia.html">Szkolenia</a>
+      <a href="webinary.html">Webinary</a>
+      <a href="ebooki.html">E-booki</a>
+      <a href="konsultacje.html">Konsultacje</a>
+      <a href="o-mnie.html">O mnie</a>
+      <a href="kontakt.html">Kontakt</a>
     </nav>
     <div class="konto">
-      <a class="k" href="#dostep">Moje konto</a>
-      <a class="btn btn-f" href="#konsultacje">Umów konsultację</a>
+      <a class="k" href="konto.html">Moje konto</a>
+      <a class="btn btn-f" href="konsultacje.html#kalendarz">Umów konsultację</a>
       <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span></button>
     </div>
   </div>
@@ -249,8 +310,8 @@ footer a:hover{text-decoration:underline}
       <h1>Doradca żywienia online. Odzyskaj zdrowie od wewnątrz</h1>
       <p class="lead">Szkolenia, webinary, e-booki i konsultacje 1:1 w jednym miejscu. Holistycznie: od jelit, przez histaminę, po pasożyty i metabolizm.</p>
       <div class="cta">
-        <a class="btn btn-z" href="#szkolenia">Zobacz szkolenia</a>
-        <a class="btn btn-f" href="#konsultacje">Umów konsultację</a>
+        <a class="btn btn-z" href="szkolenia.html">Zobacz szkolenia</a>
+        <a class="btn btn-f" href="konsultacje.html#kalendarz">Umów konsultację</a>
       </div>
       <p class="kontakt">Konsultacje online po polsku, płatność w PLN lub EUR. Tel. <a href="tel:+31624796482">+31 6 24796482</a></p>
     </div>
@@ -294,13 +355,14 @@ footer a:hover{text-decoration:underline}
     <div class="glowa">
       <div><span class="talerz" aria-hidden="true"></span><h2>Szkolenia online</h2></div>
       <p class="opis">Szczegółowe szkolenia wideo, które oglądasz w swoim tempie. Po zakupie dostęp od razu w Twoim koncie na tej stronie.</p>
+      <a class="btn btn-o" href="szkolenia.html">Zobacz wszystkie</a>
       <div class="strzalki" data-tor="t1"><button type="button" aria-label="Poprzednie">&#8592;</button><button type="button" aria-label="Następne">&#8594;</button></div>
     </div>
     <div class="tor" id="t1">
-      <article class="karta"><div class="fot"><img src="img/gastro-560.webp" srcset="img/gastro-560.webp 560w, img/gastro-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie z badania Gastro Organix" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Szkolenie z badania Gastro Organix</h3><p>Jak interpretować badanie, które kompleksowo ocenia stan jelit, zrozumieć wyniki i zaplanować kolejne kroki.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="#dostep">Zobacz program</a></div></div></article>
-      <article class="karta"><div class="fot"><img src="img/zaparcia-560.webp" srcset="img/zaparcia-560.webp 560w, img/zaparcia-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Zaparcia - przyczyny i rozwiązania" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Zaparcia - przyczyny i rozwiązania</h3><p>Możliwe przyczyny przewlekłych zaparć, kierunki diagnostyki i praktyczne strategie wspierające pracę jelit.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="#dostep">Zobacz program</a></div></div></article>
-      <article class="karta"><div class="fot"><img src="img/odchudzanie-560.webp" srcset="img/odchudzanie-560.webp 560w, img/odchudzanie-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Holistyczne odchudzanie" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Holistyczne odchudzanie</h3><p>Odchudzanie szerzej: przez zdrowie jelit, metabolizm, hormony, stres i realne przyczyny problemów z sylwetką.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="#dostep">Zobacz program</a></div></div></article>
-      <article class="karta"><div class="fot"><img src="img/histamina-grzyby-560.webp" srcset="img/histamina-grzyby-560.webp 560w, img/histamina-grzyby-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Nie możesz schudnąć? Histamina, grzyby i pasożyty" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Nie możesz schudnąć? Histamina, grzyby i pasożyty</h3><p>Dla osób, które mimo prób nie widzą efektów: jak histamina, przerost grzybów i pasożyty wpływają na wagę i energię.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="#dostep">Zobacz program</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/gastro-560.webp" srcset="img/gastro-560.webp 560w, img/gastro-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie z badania Gastro Organix" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Szkolenie z badania Gastro Organix</h3><p>Jak interpretować badanie, które kompleksowo ocenia stan jelit, zrozumieć wyniki i zaplanować kolejne kroki.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="szkolenia.html#gastro-organix">Zobacz program</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/zaparcia-560.webp" srcset="img/zaparcia-560.webp 560w, img/zaparcia-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Zaparcia - przyczyny i rozwiązania" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Zaparcia - przyczyny i rozwiązania</h3><p>Możliwe przyczyny przewlekłych zaparć, kierunki diagnostyki i praktyczne strategie wspierające pracę jelit.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="szkolenia.html#zaparcia">Zobacz program</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/odchudzanie-560.webp" srcset="img/odchudzanie-560.webp 560w, img/odchudzanie-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Holistyczne odchudzanie" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Holistyczne odchudzanie</h3><p>Odchudzanie szerzej: przez zdrowie jelit, metabolizm, hormony, stres i realne przyczyny problemów z sylwetką.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="szkolenia.html#holistyczne-odchudzanie">Zobacz program</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/histamina-grzyby-560.webp" srcset="img/histamina-grzyby-560.webp 560w, img/histamina-grzyby-1120.webp 1120w" sizes="(max-width:899px) 82vw, 300px" width="560" height="420" alt="Szkolenie Nie możesz schudnąć? Histamina, grzyby i pasożyty" loading="lazy"></div><div class="in"><span class="typ">Szkolenie online</span><h3>Nie możesz schudnąć? Histamina, grzyby i pasożyty</h3><p>Dla osób, które mimo prób nie widzą efektów: jak histamina, przerost grzybów i pasożyty wpływają na wagę i energię.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="szkolenia.html#histamina-grzyby-pasozyty">Zobacz program</a></div></div></article>
     </div>
   </div>
 </section>
@@ -310,12 +372,13 @@ footer a:hover{text-decoration:underline}
     <div class="glowa">
       <div><span class="talerz" aria-hidden="true"></span><h2>Webinary</h2></div>
       <p class="opis">Zapisy na nowe webinary z płatnością przed terminem, a po spotkaniu nagranie do kupienia w każdej chwili.</p>
+      <a class="btn btn-o" href="webinary.html">Zobacz wszystkie</a>
       <div class="strzalki" data-tor="t2"><button type="button" aria-label="Poprzednie">&#8592;</button><button type="button" aria-label="Następne">&#8594;</button></div>
     </div>
     <div class="tor trzy" id="t2">
-      <article class="karta"><div class="fot pion"><img src="img/pasozyty-512.webp" srcset="img/pasozyty-512.webp 512w, img/pasozyty-1024.webp 1024w" sizes="(max-width:899px) 82vw, 400px" width="512" height="768" alt="Webinar Pasożyty: jak je wykryć, skutecznie leczyć i zapobiec nawrotom" loading="lazy"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Pasożyty: jak je wykryć, skutecznie leczyć i zapobiec nawrotom?</h3><p>Objawy, diagnostyka, metody leczenia i sposoby ograniczania ryzyka nawrotów.</p><div class="dol"><span class="waluty">Dostęp online</span><a class="btn btn-z" href="#dostep">Kup nagranie</a></div></div></article>
-      <article class="karta"><div class="fot pion"><img src="img/histamina-1120.webp" width="1120" height="840" alt="Webinar Nadwrażliwość na histaminę" loading="lazy" style="object-position:40% 50%"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Nadwrażliwość na histaminę</h3><p>Objawy, reakcje organizmu i możliwe przyczyny problemów związanych z nadwrażliwością na histaminę.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="#dostep">Kup nagranie</a></div></div></article>
-      <article class="karta"><div class="fot pion"><img src="img/webinar-zaparcia.webp" width="640" height="800" alt="Webinar Zaparcia" loading="lazy"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Zaparcia</h3><p>Gdy woda i suszone śliwki nie pomagają: o diagnostyce, suplementacji i metodach, które się sprawdzają.</p><div class="dol"><span class="cena">30 zł</span><a class="btn btn-z" href="#dostep">Kup nagranie</a></div></div></article>
+      <article class="karta"><div class="fot pion"><img src="img/pasozyty-512.webp" srcset="img/pasozyty-512.webp 512w, img/pasozyty-1024.webp 1024w" sizes="(max-width:899px) 82vw, 400px" width="512" height="768" alt="Webinar Pasożyty: jak je wykryć, skutecznie leczyć i zapobiec nawrotom" loading="lazy"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Pasożyty: jak je wykryć, skutecznie leczyć i zapobiec nawrotom?</h3><p>Objawy, diagnostyka, metody leczenia i sposoby ograniczania ryzyka nawrotów.</p><div class="dol"><span class="waluty">Dostęp online</span><a class="btn btn-z" href="webinary.html">Kup nagranie</a></div></div></article>
+      <article class="karta"><div class="fot pion"><img src="img/histamina-1120.webp" width="1120" height="840" alt="Webinar Nadwrażliwość na histaminę" loading="lazy" style="object-position:40% 50%"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Nadwrażliwość na histaminę</h3><p>Objawy, reakcje organizmu i możliwe przyczyny problemów związanych z nadwrażliwością na histaminę.</p><div class="dol"><span class="waluty">PLN lub EUR</span><a class="btn btn-z" href="webinary.html">Kup nagranie</a></div></div></article>
+      <article class="karta"><div class="fot pion"><img src="img/webinar-zaparcia.webp" width="640" height="800" alt="Webinar Zaparcia" loading="lazy"></div><div class="in"><span class="typ">Webinar, nagranie</span><h3>Zaparcia</h3><p>Gdy woda i suszone śliwki nie pomagają: o diagnostyce, suplementacji i metodach, które się sprawdzają.</p><div class="dol"><span class="cena">30 zł</span><a class="btn btn-z" href="webinary.html">Kup nagranie</a></div></div></article>
     </div>
   </div>
 </section>
@@ -325,10 +388,11 @@ footer a:hover{text-decoration:underline}
     <div class="glowa">
       <div><span class="talerz" aria-hidden="true"></span><h2>E-booki</h2></div>
       <p class="opis">Plik trafia na Twój e-mail zaraz po płatności i zostaje do pobrania w Twoim koncie.</p>
+      <a class="btn btn-o" href="ebooki.html">Zobacz wszystkie</a>
     </div>
     <div class="tor trzy" id="t3">
-      <article class="karta"><div class="fot"><img src="img/ebook-kids.webp" width="800" height="800" alt="E-book Kids menu" loading="lazy"></div><div class="in"><span class="typ">E-book</span><h3>Kids menu</h3><p>Przepisy dla dzieci, większość bez glutenu i nabiału, oraz dobre nawyki żywieniowe na co dzień.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="#dostep">Kup teraz</a></div></div></article>
-      <article class="karta"><div class="fot"><img src="img/ebook-praktyka.webp" width="512" height="800" alt="E-book Praktyka odżywiania" loading="lazy" style="object-position:50% 40%"></div><div class="in"><span class="typ">E-book</span><h3>Praktyka odżywiania</h3><p>Proste nawyki żywieniowe, które pomogą Ci normalnie funkcjonować w dzisiejszych czasach.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="#dostep">Kup teraz</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/ebook-kids.webp" width="800" height="800" alt="E-book Kids menu" loading="lazy"></div><div class="in"><span class="typ">E-book</span><h3>Kids menu</h3><p>Przepisy dla dzieci, większość bez glutenu i nabiału, oraz dobre nawyki żywieniowe na co dzień.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="ebooki.html">Kup teraz</a></div></div></article>
+      <article class="karta"><div class="fot"><img src="img/ebook-praktyka.webp" width="512" height="800" alt="E-book Praktyka odżywiania" loading="lazy" style="object-position:50% 40%"></div><div class="in"><span class="typ">E-book</span><h3>Praktyka odżywiania</h3><p>Proste nawyki żywieniowe, które pomogą Ci normalnie funkcjonować w dzisiejszych czasach.</p><div class="dol"><span class="cena">10 zł</span><a class="btn btn-z" href="ebooki.html">Kup teraz</a></div></div></article>
     </div>
   </div>
 </section>
@@ -383,7 +447,7 @@ footer a:hover{text-decoration:underline}
           <button type="button" aria-pressed="false">16:00</button><button type="button" aria-pressed="false">18:00</button><button type="button" aria-pressed="false">19:30</button>
         </div>
         <p class="wybor" aria-live="polite">Wybierz godzinę.</p>
-        <a class="btn btn-f" href="#konsultacje">Przejdź do płatności</a>
+        <a class="btn btn-f" href="konsultacje.html#kalendarz">Przejdź do płatności</a>
         <p class="uwaga">Terminy przykładowe. Na gotowej stronie kalendarz pokazuje Pani prawdziwe wolne godziny.</p>
       </div>
     </div>
@@ -398,11 +462,12 @@ footer a:hover{text-decoration:underline}
       <h2>Cześć, nazywam się Żaklina Cudak</h2>
       <p>Jestem certyfikowanym doradcą żywienia w kierunku dietetyki klinicznej i kosmetologii. Prowadzę swoją praktykę odżywiania w Hadze w Holandii.</p>
       <p>Przed konsultacją proszę o podstawowe badania, bo zalecenia żywieniowe i suplementacyjne mają być indywidualne, bezpieczne i oparte na rzeczywistych potrzebach organizmu. Moje porady mają charakter edukacyjny i nie zastępują wizyty u lekarza.</p>
-      <div class="cta"><a class="btn btn-f" href="#konsultacje">Umów konsultację</a><a class="btn btn-o" href="#szkolenia">Zobacz szkolenia</a></div>
+      <div class="cta"><a class="btn btn-f" href="konsultacje.html#kalendarz">Umów konsultację</a><a class="btn btn-o" href="szkolenia.html">Zobacz szkolenia</a></div>
     </div>
   </div>
 </section>
 </main>
+
 
 <footer>
   <div class="wrap">
@@ -411,9 +476,9 @@ footer a:hover{text-decoration:underline}
         <div class="marka-st"><span class="talerz" aria-hidden="true" style="width:52px;height:30px"></span><b>Żaklina Cudak<br>Praktyka Odżywiania</b></div>
         <p style="margin-top:16px;max-width:360px">Szkolenia, webinary, e-booki i konsultacje żywieniowe online. Haga, Holandia.</p>
       </div>
-      <div><h3>Oferta</h3><ul><li><a href="#szkolenia">Szkolenia</a></li><li><a href="#webinary">Webinary</a></li><li><a href="#ebooki">E-booki</a></li><li><a href="#konsultacje">Konsultacje</a></li></ul></div>
+      <div><h3>Oferta</h3><ul><li><a href="szkolenia.html">Szkolenia</a></li><li><a href="webinary.html">Webinary</a></li><li><a href="ebooki.html">E-booki</a></li><li><a href="konsultacje.html">Konsultacje</a></li></ul></div>
       <div><h3>Kontakt</h3><ul><li><a href="tel:+31624796482">+31 6 24796482</a></li><li><a href="mailto:praktykaodzywienia@gmail.com">praktykaodzywienia@gmail.com</a></li><li><a href="https://www.facebook.com/praktykaodzywienia" rel="noopener">Facebook</a></li></ul></div>
-      <div><h3>Informacje</h3><ul><li><a href="#">Regulamin</a></li><li><a href="#">Polityka prywatności</a></li><li><a href="#">Odstąpienie od umowy</a></li><li><a href="#dostep">Moje konto</a></li></ul></div>
+      <div><h3>Informacje</h3><ul><li><a href="kontakt.html#dane">Regulamin</a></li><li><a href="kontakt.html#dane">Polityka prywatności</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="konto.html">Moje konto</a></li></ul></div>
     </div>
     <div class="st-dol">
       <span>&copy; 2026 Żaklina Cudak, Praktyka Odżywiania</span>
